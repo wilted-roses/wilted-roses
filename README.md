@@ -4,7 +4,7 @@
 
 name / name e prn.prn e
 
-e kaomoji label **5.12**
+e (。>///<。) label **5.12**
 
 ♡ 
 <a href="https://y0urm0thar.atabook.org/">link</a>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/819b9daf-9a53-4727-8d8e-dcd3782fdeb5" alt="image" width="75%" style="max-width: 500px; height: auto;" />
+<img src="https://github.com/user-attachments/assets/8c3c9b8f-dea5-46de-93c0-cd71e50140f1" alt="image" width="50%" style="max-width: 500px; height: auto;" />
 
 name / name e prn.prn e
 

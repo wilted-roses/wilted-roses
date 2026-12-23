@@ -5,7 +5,9 @@
 flynn / mimix e he.him 
 ![1000042042](https://github.com/user-attachments/assets/3b9ba44b-e188-4b74-a1a7-2ace67064c61)ㅤ
 
-e (。>///<。) audhd **5.12**
+
+![1000042043](https://github.com/user-attachments/assets/87442e45-fff6-4ec6-8179-84156674780d) 
+(。>///<。) audhd **5.12**
 
 ♡ 
 <a href="https://github.com/mydad-is-myhero">main</a>
